@@ -7,4 +7,3 @@
 ## Non-Technical
 - [Communication]
 - [Teamwork]
-- Expert in everything
