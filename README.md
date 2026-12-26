@@ -1,4 +1,4 @@
-# 🌟 [Harsh] | Developer Portfolio
+# 🌟 Harsh | Developer Portfolio
 
 > Seekhte raho, banate raho.
 
@@ -11,4 +11,4 @@
 | 💡 Interests | [Interests](interests.md) |
 | 🎯 Goals | [Goals](goals.md) |
 
-📫 **Contact:** [tera email]
+📫 **Contact:** harshvishwakarmaaktu@gmail.com
