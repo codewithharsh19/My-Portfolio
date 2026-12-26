@@ -10,3 +10,5 @@
 | 🚀 Projects | [Projects](projects.md) |
 | 💡 Interests | [Interests](interests.md) |
 | 🎯 Goals | [Goals](goals.md) |
+
+📫 **Contact:** [tera email]
