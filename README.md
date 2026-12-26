@@ -1,4 +1,4 @@
-# 🌟 [Naam] | Developer Portfolio
+# 🌟 [Harsh] | Developer Portfolio
 
 > Seekhte raho, banate raho.
 
